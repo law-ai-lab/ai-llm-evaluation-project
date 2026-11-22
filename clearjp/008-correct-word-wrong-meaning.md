@@ -2,7 +2,8 @@
 ## When the Japanese word is correct — but the meaning is wrong
 
 **Japanese AI & Localization Quality Review**  
-**Website:** [clearjp.com](https://clearjp.com)
+**Website:** [clearjp.com](https://clearjp.com)  
+**Client-facing case:** [When the Japanese word is correct — but the meaning is wrong](https://clearjp.com/cases/correct-word-wrong-meaning/)
 
 A natural sentence can be interpreted fluently and still produce the wrong response. This case reviews how an AI-assisted service moves from Japanese words to a contextual meaning, a user goal and a permitted next action.
 
