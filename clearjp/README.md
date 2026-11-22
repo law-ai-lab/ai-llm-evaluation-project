@@ -10,4 +10,6 @@ AI-assisted fictional portfolio exercises demonstrating structured Japanese prod
 - [Case #007 — AI error messages: when Japanese makes the user feel blamed](./007-ai-error-messages-user-blame.md)
 - [Case #008 — When the Japanese word is correct — but the meaning is wrong](./008-correct-word-wrong-meaning.md)
 
+[Client-facing Case #008 and paid Mini review](https://clearjp.com/cases/correct-word-wrong-meaning/) · [ClearJP review examples](https://clearjp.com/cases/)
+
 Each case identifies its scope and limitations. These examples are not client projects.
