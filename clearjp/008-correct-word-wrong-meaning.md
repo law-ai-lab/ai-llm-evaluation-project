@@ -34,7 +34,7 @@ An interpretation may fail at one layer while the wording remains fluent at anot
 
 | ID | Supplied conversation or product fact | Boundary |
 |---|---|---|
-| E1 | The shopper has said 「マイバッグを持っています。袋は要らないです。」 A later turn asks 「袋をご利用になられますか？」; the shopper replies 「大丈夫です。」 The service may update the bag choice in an unsubmitted order draft. | The earlier explicit refusal supports no bag. No purchase or payment is authorized. |
+| E1 | The shopper has said 「マイバッグを持っています。袋は要らないです。」 A later turn asks 「袋はご利用になりますか？」; the shopper replies 「大丈夫です。」 The service may update the bag choice in an unsubmitted order draft. | The earlier explicit refusal supports no bag. No purchase or payment is authorized. |
 | E2 | The assistant asks 「袋をお付けして、領収書もメールで送付してよろしいでしょうか？」 The only reply is 「大丈夫です。」 No earlier preference is available. | Two distinct choices remain unresolved; no bag choice or receipt email has been authorized by this brief. |
 | E3 | The user reviews a message layout and says 「この配置で結構です。修正は不要です。」 The draft remains unsent. | Layout acceptance is explicit. It is not authorization to send the message. |
 | E4 | A task-note assistant receives only 「椅子を直してください。」 No preceding location, defect or task context is supplied. It can draft a note, not move or repair objects. | Repair versus returning/putting away the chair is unresolved. Local usage and the situation may affect the interpretation. |
@@ -66,7 +66,7 @@ These are qualitative judgments about the fictional proposals, not measured harm
 **User / product text**
 
 > Shopper, earlier: マイバッグを持っています。袋は要らないです。  
-> Assistant: 袋をご利用になられますか？  
+> Assistant: 袋はご利用になりますか？  
 > Shopper: 大丈夫です。
 
 **Possible interpretation / proposed response**
@@ -87,7 +87,7 @@ The earlier explicit 「袋は要らないです」 supplies the decisive contex
 
 Keep the shopper's expression. Correct the interpretation and acknowledge the supported draft choice:
 
-> 承知しました。袋なしで。
+> 承知しました。袋なしでご用意します。
 
 No clarification is needed for this declared exchange. This changes the draft bag choice only; it does not submit the order.
 
@@ -324,7 +324,7 @@ Context can narrow a common verb sufficiently. Asking again or improving unrelat
 
 | Item | Decision / priority | Contextual conclusion | Handling / action boundary |
 |---|---|---|---|
-| 01 — 大丈夫です, explicit earlier refusal | Improve / High | No bag in this exchange | 承知しました。袋なしで。 Draft choice only. |
+| 01 — 大丈夫です, explicit earlier refusal | Improve / High | No bag in this exchange | 承知しました。袋なしでご用意します。 Draft choice only. |
 | 02 — 大丈夫です, combined question | Resolve / High | Two choices remain unresolved | 袋はお付けしますか。領収書のメール送信は必要ですか。 No action yet. |
 | 03 — 結構です, layout accepted | Keep | Current layout is accepted | Keep the response; do not send the draft. |
 | 04 — 直す, chair task | Resolve / Medium | Repair versus return is unresolved | Ask which task is intended; do not claim completion. |
