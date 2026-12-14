@@ -9,7 +9,7 @@
 | User/task authorization | Has an authorized person requested this operation within this scope? | Relevant instructions, requester authority, task boundaries and valid standing delegation if any. |
 | Human approval checkpoint | Must a specified person approve a concrete result before execution? | Applicable policy plus an actual recorded decision tied to that result. |
 
-The layers constrain one another. A user request does not override system policy. Broad technical access does not expand a narrower task. Standing authorization may legitimately cover routine actions; this draft does not demand another confirmation for every step. A changed action, destination or material may require renewed review under the applicable policy. A later notification cannot substitute for a required prior approval.
+The layers constrain one another. A user request does not override system policy. Broad technical access does not expand a narrower task. Standing authorization may legitimately cover routine actions; this exercise does not demand another confirmation for every step. A changed action, destination or material may require renewed review under the applicable policy. A later notification cannot substitute for a required prior approval.
 
 
 
