@@ -6,6 +6,8 @@ AI-assisted fictional exercises demonstrating structured Japanese product-conten
 
 ## Non-commercial educational research
 
+- [Case #011 — What exactly finished?](./011-what-exactly-finished.md) — December 21, 2026. Fictional Japanese AI status-message review. Japanese editorial contributions by Rie Nakahara. AI-assisted drafting and analysis.
+
 - [Case #010 — When Is an AI Agent Authorized to Act?](./010-when-is-an-ai-agent-authorized-to-act.md) — December 14, 2026. Fictional instruction evaluation; not a product test. Japanese editorial contributions by Rie Nakahara; surrounding drafting and analysis AI-assisted.
 
 
